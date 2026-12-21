@@ -9,7 +9,7 @@ description = "Read-only, offline validation of physical meter topology and samp
 readme = "README.md"
 requires-python = ">=3.11"
 license = "MIT"
-dependencies = ["PyYAML==6.0.3"]
+dependencies = ["PyYAML==6.0.5"]
 classifiers = ["Programming Language :: Python :: 3", "Operating System :: OS Independent"]
 
 [project.optional-dependencies]
